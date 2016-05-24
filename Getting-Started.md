@@ -1,0 +1,28 @@
+# Getting Started
+Crowddriven install package has two different components, Dive and Tag and are both built up on a different framework. As Crowddriven Tag is querying statistical data from the Dive database there is a need to have a minimal of importing also the dummy dive database in order to get Crowddriven Tag working. 
+
+The minimum requirements for Crowddriven Tag are at least Java 7, Maven and MySQL to run the server with Jetty in Debug mode. The script in next subsection will look for the java and mvn executables. 
+
+## Downloading the Source code
+The source code can be found on the [Github project page](https://github.com/marco4/crowddriven).
+
+You can either clone (or fork) the repository (git clone git@github.com:marco4/crowddriven.git), or you can download the source as a ZIP file.
+
+## Creating the Database
+Crowddriven requires a MySQL database to work with and the import data set can be found via [sql file](https://github.com/marco4/crowddriven/blob/master/database%20structure.sql).
+
+`$ mysql -u root < sql/database%20structure.sql`
+
+As already is integrated in the sql file there is a need of one or more users who have the isAdmin in the User table needs to be active ('1').
+
+## Adding video's
+
+
+
+### Channels
+As addition you can add a category on every video in the column name 'channel' in the table 'Video'. We used this in the project to make a distinction between every season to avoid bringing spoilers to the end user. In the 'campaign-container' below components in the view directory you can find the Ajax request which channel should be loaded in the video-slider. 
+
+`url: "z_videoslider?channel=s3"` means load Season 3.
+
+## Starting Maven Jettty server
+When the Mysql server is installed 
