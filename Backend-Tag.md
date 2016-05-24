@@ -116,3 +116,17 @@ Table ResetPassword contains a record for each password reset request. It has th
 *  `creationDate:` date/time at which request was created
 *  `resetDate:` date/time at which the request was honored (by user following link in email)
 
+## Logs
+In order to measure all the activity we have implemented a logging function. It has the following fields:
+
+*  `id:` auto-incrementing ID
+*  `clientip:` The ip of user
+*  `userid:` When loggedin the userid, otherwise anonymous
+*  `dated:` timestamp of action
+*  `logger:` Via which controller or service action is actuated
+*  `level:` Debug or Info
+*  `action:` The action the user or server conducted
+*  `message:` detailed message of action
+*  `referer:` the referer to it's page
+*  `user_agent:` user Browser en OS of user.
+
