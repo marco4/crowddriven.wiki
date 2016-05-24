@@ -16,13 +16,16 @@ Crowddriven requires a MySQL database to work with and the import data set can b
 As already is integrated in the sql file there is a need of one or more users who have the isAdmin in the User table needs to be active ('1').
 
 ## Adding video's
-
-
+For the project we used short clips of the tv-show and categorized them per season. To start the server there need to be video's in the database. It is important to fill the table 'Video' with your own records in the MySQL database. You can find below the topic 'Backend' the structure of the table. 
 
 ### Channels
 As addition you can add a category on every video in the column name 'channel' in the table 'Video'. We used this in the project to make a distinction between every season to avoid bringing spoilers to the end user. In the 'campaign-container' below components in the view directory you can find the Ajax request which channel should be loaded in the video-slider. 
 
+An Example of loading Season 3 in the video slider:
 `url: "z_videoslider?channel=s3"` means load Season 3.
 
-## Starting Maven Jettty server
-When the Mysql server is installed 
+## Starting Maven Jetty server
+When the Mysql server is installed you need to be in the top directory of the src file. When all dependencies are properly installed you can start the server by the following command:
+`mvn jetty:run`
+
+When it is loaded succesfully you can address the server by `localhost:8080`
