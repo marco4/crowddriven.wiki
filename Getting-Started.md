@@ -1,6 +1,7 @@
 # Getting Started
 Crowddriven install package has two different components, Dive and Tag and are both built up on a different framework. As Crowddriven Tag is querying statistical data from the Dive database there is a need to have a minimal of importing also the dummy dive database in order to get Crowddriven Tag working. 
 
+# Crowddriven Tag
 The minimum requirements for Crowddriven Tag are at least Java 7, Maven and MySQL to run the server with Jetty in Debug mode. The script in next subsection will look for the java and mvn executables. 
 
 ## Downloading the Source code
@@ -29,3 +30,6 @@ When the Mysql server is installed you need to be in the top directory of the sr
 `mvn jetty:run`
 
 When it is loaded succesfully you can address the server by `localhost:8080`
+
+# Crowddriven Dive
+...
