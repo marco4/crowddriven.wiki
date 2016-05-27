@@ -1,7 +1,7 @@
 # What Is Crowddriven?
-The Crowddriven(CD) platform is a completely new and revolutionary experience, combining an innovative browse and search platform with an addicting crowdsourcing game, in order to generate continuous engagement from the crowd in relation to television series. Crowddriven exists of an annotation game and an innovative linked data browser. The developed game allows users to watch a video and simultaneously enter tags in order to generate high-quality tags for specific videos. The linked data browser allows users to share, edit and flag certain events in order to improve their own search experience and that of others.
+The Crowddriven(CD) platform is a completely new and revolutionary experience, combining an innovative browse and search platform with an addicting crowdsourcing game, in order to generate continuous engagement from the crowd in relation to television series. Crowddriven exists of an annotation game (CD Tag) and an innovative linked data browser (CD Dive). The developed game allows users to watch a video and simultaneously enter tags in order to generate high-quality tags for specific videos. The linked data browser allows users to share, edit and flag certain events in order to improve their own search experience and that of others.
 
-This platform is focussed on the serie Game of Thrones but is scalable to any project what needs to retrieve annotated by the crowd and a intuitive browser to navigate through all this data. 
+This platform is focussed on the serie Game of Thrones but is scalable to any project what needs to retrieve annotated data by the crowd and a intuitive browser to navigate through all this data. 
 
 ## What is Crowddriven Tag?
 ![Crowddriven Tag Logo](http://ec2-52-28-200-8.eu-central-1.compute.amazonaws.com:8080/static/img/CDT-logo.jpg)
@@ -10,6 +10,7 @@ Crowddriven Tag is an addictive annotation game and developed to gather high qua
 
 
 ## What is Crowddriven Dive?
+...
 
 ## History of Crowddriven 
 Video data on the web is growing cumulatively every day, future prospects indicate that the amount of video data on the web will only continue to increase. Videos on the web are queried by its description and the tags that the uploader is asked to enter. User-generated tags are generally inefficient for search queries since the user either provides tags which are on an expert level or of low descriptive quality, leading to unfindable videos for the greater crowd.
