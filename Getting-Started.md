@@ -33,13 +33,18 @@ When it is loaded succesfully you can address the server by `localhost:8080`
 
 # Crowddriven Dive
 The second part of Crowddriven is Crowddriven DIVE. To install DIVE you need to have installed:
-* * * Apache
-* * * PHP5
-* * * MySQL
-* * * cURL
-* * * PHP APC
-* * * A server, or container on a server to run the platform on
+* Apache
+* PHP5
+* MySQL
+* cURL
+* PHP APC
+* A server, or container on a server to run the platform on
 
 ## Setting up your directory
 
-Create a virtual host
+After having installed all the dependencies, you will need to create a [virtual host](https://www.digitalocean.com/community/tutorials/how-to-set-up-apache-virtual-hosts-on-ubuntu-14-04-lts) at (for example) /var/www/DIVE/web, were the 'web' folder is going to contain all the files that are going to be served to the user.
+Extract all the DIVE files in the zip to /var/www/DIVE. Then install the packages by running sudo composer.phar install or sudo composer install.
+
+## Creating the database
+
+Now it's time to create a [new user](https://www.digitalocean.com/community/tutorials/how-to-create-a-new-user-and-grant-permissions-in-mysql) (or if you already have a user on MySQL, that's fine too), and [a new database](https://www.digitalocean.com/community/tutorials/how-to-create-and-manage-databases-in-mysql-and-mariadb-on-a-cloud-server), in MySQL.
