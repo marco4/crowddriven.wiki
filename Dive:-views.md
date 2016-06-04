@@ -1,0 +1,1 @@
+Hier informatie over Twig, de templating engine en over de templates zelf
