@@ -48,3 +48,16 @@ Extract all the DIVE files in the zip to /var/www/DIVE. Then install the package
 ## Creating the database
 
 Now it's time to create a [new user](https://www.digitalocean.com/community/tutorials/how-to-create-a-new-user-and-grant-permissions-in-mysql) (or if you already have a user on MySQL, that's fine too), and [a new database](https://www.digitalocean.com/community/tutorials/how-to-create-and-manage-databases-in-mysql-and-mariadb-on-a-cloud-server), in MySQL.
+
+Now, edit the app parameters file (/app/config/parameters.yml.dist) according to your data. Fill in the correct credentials at database_name, database_user, database_password, mailer_user, mailer_password and dive_database_host, which is a sparql endpoint needed for the queries to be sent to.
+
+Now, to fill the database, run the schema_force.sh file by entering the sudo ./schema_force.sh.
+Clear the cache by running sudo ./cache_clear.sh.
+
+## Permissions
+Edit the permissions_fix.sh file and replace on line two the %name%:www-data by your own [%user%:wwwgroup](http://www.cyberciti.biz/faq/how-to-use-chmod-and-chown-command/)
+Run sudo ./permissions_fix.sh.
+
+Now, add your ip address to the whitelist in the app_dev.php file. (/web/app_dev.php line 14)
+
+That's it! You are now ready to run DIVE
