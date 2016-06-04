@@ -32,4 +32,14 @@ When the Mysql server is installed you need to be in the top directory of the sr
 When it is loaded succesfully you can address the server by `localhost:8080`
 
 # Crowddriven Dive
-...
+The second part of Crowddriven is Crowddriven DIVE. To install DIVE you need to have installed:
+* * * Apache
+* * * PHP5
+* * * MySQL
+* * * cURL
+* * * PHP APC
+* * * A server, or container on a server to run the platform on
+
+## Setting up your directory
+
+Create a virtual host
