@@ -1,0 +1,1 @@
+Hier komt informatie over de architectuur van de databases, wat de databases bevatten en de ClioPatria server
